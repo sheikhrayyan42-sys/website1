@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>New Arrivals - Limelight Inspired</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #111827;
+            color: #e5e7eb;
+        }
+
+        .animate-fade-in {
+            animation: fadeIn 1s ease-in-out forwards;
+        }
+        
+        .animate-slide-up {
+            animation: slideUp 1s ease-out forwards;
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        @keyframes slideUp {
+            from { transform: translateY(20px); opacity: 0; }
+            to { transform: translateY(0); opacity: 1; }
+        }
+
+        .product-card {
+            transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+            border-radius: 1rem;
+        }
+
+        .product-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+        }
+
+        .add-to-cart-btn {
+            transition: transform 0.3s ease-in-out, background-color 0.3s ease-in-out;
+        }
+
+        .add-to-cart-btn:hover {
+            transform: scale(1.05);
+            background-color: #3b82f6;
+        }
+    </style>
+</head>
+<body class="bg-slate-950">
+
+    <!-- Header -->
+    <header class="bg-slate-900 shadow-lg py-4 px-6 sticky top-0 w-full z-50">
+        <div class="container mx-auto flex justify-between items-center">
+            <a href="#" class="text-3xl font-bold text-blue-500">Limelight Inspired</a>
+            <nav>
+                <ul class="flex space-x-6 text-gray-300 font-medium">
+                    <li><a href="#" class="hover:text-blue-500 transition-colors duration-200">New Arrivals</a></li>
+                    <li><a href="#" class="hover:text-blue-500 transition-colors duration-200">FAQs</a></li>
+                    <li><a href="#" class="hover:text-blue-500 transition-colors duration-200">Shop All</a></li>
+                    <li><a href="#" class="hover:text-blue-500 transition-colors duration-200">Sale</a></li>
+                </ul>
+            </nav>
+            <div class="flex items-center space-x-4 text-gray-400">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 hover:text-blue-500 cursor-pointer transition-colors duration-200" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
+                </svg>
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 hover:text-blue-500 cursor-pointer transition-colors duration-200" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" />
+                </svg>
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 hover:text-blue-500 cursor-pointer transition-colors duration-200" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z" />
+                </svg>
+            </div>
+        </div>
+    </header>
+
+    <!-- New Arrivals Section -->
+    <main class="py-24 animate-fade-in">
+        <div class="container mx-auto px-6">
+            <h1 class="text-5xl font-extrabold text-center text-blue-500 mb-4 animate-slide-up">New Arrivals</h1>
+            <p class="text-center text-gray-400 mb-12 animate-slide-up" style="animation-delay: 0.2s;">Discover our latest collection, designed with you in mind.</p>
+            
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-8">
+                <!-- Product Card 1 -->
+                <div class="product-card bg-slate-800 p-4 shadow-lg flex flex-col items-center text-center animate-slide-up" style="animation-delay: 0.4s;">
+                    <img src="https://placehold.co/600x900/4a5568/ffffff?text=Product+1" alt="Product 1" class="w-full h-auto rounded-lg mb-4 object-cover">
+                    <h3 class="text-xl font-semibold mb-2">The Serenity Dress</h3>
+                    <p class="text-lg text-gray-400 mb-4">$85.00</p>
+                    <button class="add-to-cart-btn bg-blue-600 text-white font-semibold py-3 px-6 rounded-full w-full">Add to Cart</button>
+                </div>
+                
+                <!-- Product Card 2 -->
+                <div class="product-card bg-slate-800 p-4 shadow-lg flex flex-col items-center text-center animate-slide-up" style="animation-delay: 0.6s;">
+                    <img src="https://placehold.co/600x900/6b7280/ffffff?text=Product+2" alt="Product 2" class="w-full h-auto rounded-lg mb-4 object-cover">
+                    <h3 class="text-xl font-semibold mb-2">The Midnight Blouse</h3>
+                    <p class="text-lg text-gray-400 mb-4">$50.00</p>
+                    <button class="add-to-cart-btn bg-blue-600 text-white font-semibold py-3 px-6 rounded-full w-full">Add to Cart</button>
+                </div>
+
+                <!-- Product Card 3 -->
+                <div class="product-card bg-slate-800 p-4 shadow-lg flex flex-col items-center text-center animate-slide-up" style="animation-delay: 0.8s;">
+                    <img src="https://placehold.co/600x900/9ca3af/ffffff?text=Product+3" alt="Product 3" class="w-full h-auto rounded-lg mb-4 object-cover">
+                    <h3 class="text-xl font-semibold mb-2">The Urban Jacket</h3>
+                    <p class="text-lg text-gray-400 mb-4">$150.00</p>
+                    <button class="add-to-cart-btn bg-blue-600 text-white font-semibold py-3 px-6 rounded-full w-full">Add to Cart</button>
+                </div>
+
+                <!-- Product Card 4 -->
+                <div class="product-card bg-slate-800 p-4 shadow-lg flex flex-col items-center text-center animate-slide-up" style="animation-delay: 1.0s;">
+                    <img src="https://placehold.co/600x900/d1d5db/ffffff?text=Product+4" alt="Product 4" class="w-full h-auto rounded-lg mb-4 object-cover">
+                    <h3 class="text-xl font-semibold mb-2">The Comfy Jumpsuit</h3>
+                    <p class="text-lg text-gray-400 mb-4">$95.00</p>
+                    <button class="add-to-cart-btn bg-blue-600 text-white font-semibold py-3 px-6 rounded-full w-full">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-black text-white py-12">
+        <div class="container mx-auto px-6 grid grid-cols-1 md:grid-cols-4 gap-8">
+            <div>
+                <h3 class="text-xl font-bold mb-4">Limelight Inspired</h3>
+                <p class="text-sm text-gray-400">Fashion that defines you. Elegance in every detail.</p>
+            </div>
+            <div>
+                <h4 class="text-lg font-semibold mb-4">Quick Links</h4>
+                <ul class="space-y-2 text-sm text-gray-400">
+                    <li><a href="#" class="hover:text-blue-500">About Us</a></li>
+                    <li><a href="#" class="hover:text-blue-500">Contact Us</a></li>
+                    <li><a href="#" class="hover:text-blue-5
